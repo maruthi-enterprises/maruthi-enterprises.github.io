@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="kn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maruthi Enterprises — ಮಾರುತಿ ಎಂಟರ್‌ಪ್ರೈಸಸ್ | Sericulture Items &amp; Water, KGF</title>
+<meta name="description" content="Maruthi Enterprises, Chambarasanapalli, Kempapura, KGF — all sericulture items (mulberry saplings, chawki DFLs, chandrike, trays, nets, roll paper, fertilizers) and 30-litre drinking water cans at ₹10. Call 9916139939.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+Tamma+2:wght@500;600;700;800&family=Noto+Sans+Kannada:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --leaf:#2F5E2A;
+    --leaf-dark:#234A1F;
+    --leaf-pale:#EAF2E6;
+    --gold:#E9B63B;
+    --gold-soft:#FBF0D2;
+    --water:#1B6FA8;
+    --water-pale:#E3F0F8;
+    --ink:#22301F;
+    --body:#4A5546;
+    --line:#D9E2D4;
+    --radius:14px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{
+    font-family:"Noto Sans Kannada",system-ui,sans-serif;
+    color:var(--ink);
+    background:#fff;
+    line-height:1.65;
+    padding-bottom:84px; /* room for sticky action bar */
+  }
+  h1,h2,h3{font-family:"Baloo Tamma 2","Noto Sans Kannada",sans-serif;line-height:1.25}
+  a{color:var(--leaf)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px}
+
+  /* Hero */
+  .hero{background:var(--leaf);color:#fff;padding:40px 0 34px;position:relative;overflow:hidden}
+  .hero .leafmark{position:absolute;right:-40px;top:-30px;opacity:.14;width:260px;height:260px}
+  .hero-kicker{color:var(--gold);font-weight:600;font-size:1.05rem}
+  .hero h1{font-size:clamp(2.1rem,8vw,3.4rem);font-weight:800;color:#fff;margin:2px 0 0}
+  .hero .en-name{font-family:"Baloo Tamma 2",sans-serif;font-size:clamp(1.15rem,4vw,1.5rem);font-weight:600;color:var(--gold-soft)}
+  .hero p.tag{margin-top:14px;max-width:34ch;font-size:1.05rem;color:#E8F0E4}
+  .hero .place{margin-top:16px;font-size:.95rem;color:#C9DCC2}
+  .badge-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+  .badge{background:var(--leaf-dark);border:1px solid rgba(255,255,255,.18);border-radius:999px;padding:6px 14px;font-size:.9rem;color:#F2F7EF}
+  .badge strong{color:var(--gold)}
+
+  section{padding:36px 0}
+  .sec-title{font-size:1.6rem;font-weight:700;color:var(--leaf-dark)}
+  .sec-title small{display:block;font-family:"Noto Sans Kannada",sans-serif;font-size:.95rem;font-weight:500;color:var(--body)}
+  .sec-note{margin-top:8px;color:var(--body);max-width:60ch}
+
+  /* Products */
+  .items{margin-top:22px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .item{display:flex;align-items:center;gap:14px;padding:14px 16px;border-top:1px solid var(--line);background:#fff}
+  .item:first-child{border-top:none}
+  .item:nth-child(even){background:#FBFDF9}
+  .item .ic{flex:0 0 42px;height:42px;border-radius:10px;background:var(--leaf-pale);display:flex;align-items:center;justify-content:center}
+  .item .ic svg{width:24px;height:24px;stroke:var(--leaf);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .item .names{flex:1;min-width:0}
+  .item .kn{font-weight:600;font-size:1.02rem}
+  .item .en{font-size:.88rem;color:var(--body)}
+  .item .price{font-size:.85rem;color:var(--leaf);font-weight:600;white-space:nowrap}
+  .all-items{margin-top:14px;background:var(--gold-soft);border-radius:var(--radius);padding:14px 18px;font-weight:600;color:#6B5212}
+  .all-items span{display:block;font-weight:400;font-size:.92rem;color:#7A6630}
+
+  /* Water */
+  .water{background:var(--water-pale);border-top:4px solid var(--water)}
+  .water .sec-title{color:var(--water)}
+  .water-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:22px}
+  @media(max-width:620px){.water-grid{grid-template-columns:1fr}}
+  .water-card{background:#fff;border-radius:var(--radius);padding:22px 20px;border:1px solid #C6DDEE}
+  .water-card h3{color:var(--water);font-size:1.15rem}
+  .price-big{font-family:"Baloo Tamma 2",sans-serif;font-size:3rem;font-weight:800;color:var(--water);line-height:1.1}
+  .price-big span{font-size:1rem;font-weight:600;color:var(--body)}
+  .water-card p{font-size:.95rem;color:var(--body);margin-top:8px}
+  .water-card .kn-line{color:var(--ink);font-weight:500}
+
+  /* About + contact */
+  .about p{max-width:62ch;margin-top:10px;color:var(--body)}
+  .about .kn-para{color:var(--ink)}
+  .contact-box{margin-top:22px;border:1px solid var(--line);border-radius:var(--radius);padding:22px 20px;background:#FBFDF9}
+  .contact-box dt{font-weight:700;color:var(--leaf-dark);margin-top:14px;font-size:.95rem}
+  .contact-box dt:first-child{margin-top:0}
+  .contact-box dd{margin:2px 0 0;color:var(--body)}
+  .contact-box a{font-weight:600;word-break:break-all}
+  .map-link{display:inline-block;margin-top:16px;font-weight:600}
+
+  footer{padding:26px 0 40px;border-top:1px solid var(--line);color:var(--body);font-size:.9rem}
+
+  /* Sticky action bar */
+  .actionbar{
+    position:fixed;left:0;right:0;bottom:0;z-index:20;
+    display:flex;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));
+    background:#fff;border-top:1px solid var(--line);box-shadow:0 -4px 18px rgba(34,48,31,.08);
+  }
+  .actionbar a{
+    flex:1;display:flex;align-items:center;justify-content:center;gap:8px;
+    border-radius:12px;padding:13px 10px;font-weight:700;text-decoration:none;
+    font-family:"Baloo Tamma 2","Noto Sans Kannada",sans-serif;font-size:1.05rem;
+  }
+  .actionbar a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  .btn-call{background:var(--leaf);color:#fff}
+  .btn-wa{background:var(--gold);color:#3A2E07}
+  .actionbar svg{width:20px;height:20px;fill:currentColor}
+  @media(min-width:900px){.actionbar{max-width:760px;left:50%;transform:translateX(-50%);border-radius:16px 16px 0 0;border:1px solid var(--line);border-bottom:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <svg class="leafmark" viewBox="0 0 100 100" aria-hidden="true">
+    <path d="M50 8 C 78 24, 86 56, 50 94 C 14 56, 22 24, 50 8 Z" fill="#fff"/>
+    <path d="M50 14 L 50 88 M50 34 C 60 38, 68 46, 72 56 M50 34 C 40 38, 32 46, 28 56 M50 56 C 58 60, 64 66, 67 74 M50 56 C 42 60, 36 66, 33 74" stroke="#2F5E2A" stroke-width="2" fill="none"/>
+  </svg>
+  <div class="wrap">
+    <div class="hero-kicker">ರೇಷ್ಮೆ ಕೃಷಿ ಸಾಮಗ್ರಿ ಮತ್ತು ಕುಡಿಯುವ ನೀರು</div>
+    <h1>ಮಾರುತಿ ಎಂಟರ್‌ಪ್ರೈಸಸ್</h1>
+    <div class="en-name">Maruthi Enterprises</div>
+    <p class="tag">All sericulture items under one roof — and clean drinking water for your home and functions.</p>
+    <p class="place">Chambarasanapalli, Kempapura, KGF — 563113 · ಬೆಳಿಗ್ಗೆ 6 ರಿಂದ ರಾತ್ರಿ 8 (6 AM – 8 PM)</p>
+    <div class="badge-row">
+      <span class="badge">ಎಲ್ಲಾ ರೇಷ್ಮೆ ಸಾಮಗ್ರಿ · All sericulture items</span>
+      <span class="badge">ನೀರಿನ ಕ್ಯಾನ್ <strong>₹10</strong> · Water can ₹10</span>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="products">
+    <div class="wrap">
+      <h2 class="sec-title">ನಮ್ಮ ಉತ್ಪನ್ನಗಳು <small>Our products — prices on call: 99161 39939</small></h2>
+      <p class="sec-note">ಬೆಲೆ ದಿನದ ದರದಂತೆ ಇರುತ್ತದೆ. ಕರೆ ಮಾಡಿ ಅಥವಾ ವಾಟ್ಸಾಪ್ ಮಾಡಿ — ಇಂದಿನ ಬೆಲೆ ತಿಳಿಸುತ್ತೇವೆ. Rates change with the market, so call or WhatsApp us for today's price.</p>
+
+      <div class="items">
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21 V8 M12 13 C15 12 17 9.5 17.5 6.5 M12 10 C9.5 9.5 7.5 7.5 7 4.5"/></svg></div>
+          <div class="names"><div class="kn">ಹಿಪ್ಪುನೇರಳೆ ಸಸಿ</div><div class="en">Mulberry saplings</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="12" rx="5.5" ry="8"/><path d="M9 7 C11 9 13 9 15 7 M9 12 C11 14 13 14 15 12 M9 17 C11 15 13 15 15 17"/></svg></div>
+          <div class="names"><div class="kn">ಚಾಕಿ ಹುಳು (ಡಿ.ಎಫ್.ಎಲ್)</div><div class="en">Silkworm chawki — DFLs</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1.5"/><path d="M8 4 V20 M12 4 V20 M16 4 V20 M4 9 H20 M4 15 H20"/></svg></div>
+          <div class="names"><div class="kn">ಚಂದ್ರಿಕೆ</div><div class="en">Chandrike (mountages)</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M3 9 H21 L19 16 H5 Z M7 9 V7 H17 V9"/></svg></div>
+          <div class="names"><div class="kn">ಸಾಕಣೆ ಟ್ರೇಗಳು</div><div class="en">Rearing trays</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 4 L20 20 M20 4 L4 20 M12 2 V22 M2 12 H22"/></svg></div>
+          <div class="names"><div class="kn">ಬಲೆಗಳು (ನೆಟ್)</div><div class="en">Nets</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M6 20 H18 M7 20 C7 12 9 9 12 5 C15 9 17 12 17 20"/></svg></div>
+          <div class="names"><div class="kn">ಸುಣ್ಣ ಮತ್ತು ಸೋಂಕು ನಿವಾರಕ</div><div class="en">Lime &amp; disinfectants</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><circle cx="7" cy="12" r="3.5"/><path d="M7 8.5 H17 C19 8.5 20.5 10 20.5 12 C20.5 14 19 15.5 17 15.5 H7"/></svg></div>
+          <div class="names"><div class="kn">ರೋಲ್ ಪೇಪರ್ — 5 ಅಡಿ ಮತ್ತು 6 ಅಡಿ</div><div class="en">Roll paper — 5 ft &amp; 6 ft widths</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M9 3 H15 V7 L17 20 H7 L9 7 Z M9 7 H15"/></svg></div>
+          <div class="names"><div class="kn">ಬ್ಲೀಚಿಂಗ್ ಪೌಡರ್</div><div class="en">Bleaching powder</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="14" rx="1"/><path d="M8 9 H16 M8 12 H16 M8 15 H12"/></svg></div>
+          <div class="names"><div class="kn">ದಿನಪತ್ರಿಕೆ (ಹಳೆ ಪೇಪರ್)</div><div class="en">Newspaper</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+        <div class="item">
+          <div class="ic"><svg viewBox="0 0 24 24"><path d="M8 3 H16 L15 9 H9 Z M9 9 L7 21 H17 L15 9 M10 14 H14"/></svg></div>
+          <div class="names"><div class="kn">ರೇಷ್ಮೆ ಕೃಷಿಗೆ ಗೊಬ್ಬರಗಳು</div><div class="en">Fertilizers for sericulture</div></div>
+          <div class="price">ಬೆಲೆಗೆ ಕರೆ ಮಾಡಿ</div>
+        </div>
+      </div>
+
+      <div class="all-items">
+        ಇನ್ನೂ ಹಲವು — ಎಲ್ಲಾ ರೇಷ್ಮೆ ಕೃಷಿ ಸಾಮಗ್ರಿಗಳು ಲಭ್ಯ.
+        <span>And more — every sericulture item you need is available. If you don't see it here, just ask us.</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="water" id="water">
+    <div class="wrap">
+      <h2 class="sec-title">ಕುಡಿಯುವ ನೀರು <small>Drinking water</small></h2>
+      <div class="water-grid">
+        <div class="water-card">
+          <h3>ನೀರಿನ ಕ್ಯಾನ್ — 30 ಲೀಟರ್</h3>
+          <div class="price-big">₹10 <span>/ ಕ್ಯಾನ್ (per can)</span></div>
+          <p class="kn-line">ಅಂಗಡಿಯಿಂದ ಕೊಂಡೊಯ್ಯಿರಿ — ಮನೆಗೆ ತಲುಪಿಸುವ ಸೌಲಭ್ಯ ಇಲ್ಲ.</p>
+          <p>30-litre can of clean drinking water. Pickup from the shop — home delivery is not available.</p>
+        </div>
+        <div class="water-card">
+          <h3>ಮದುವೆ ಮತ್ತು ಸಮಾರಂಭಗಳಿಗೆ ಕ್ಯಾನ್ ಬಾಡಿಗೆ</h3>
+          <p class="kn-line">ಮದುವೆ, ಹಬ್ಬ, ಸಮಾರಂಭಗಳಿಗೆ ಹೆಚ್ಚಿನ ಕ್ಯಾನ್‌ಗಳು ಬಾಡಿಗೆಗೆ ಸಿಗುತ್ತವೆ. ಭದ್ರತಾ ಠೇವಣಿ ಅಗತ್ಯ.</p>
+          <p>Cans on rent for marriages and functions — a refundable security deposit is required. Call us with your date and how many cans you need.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="wrap">
+      <h2 class="sec-title">ನಮ್ಮ ಬಗ್ಗೆ <small>About us</small></h2>
+      <p class="kn-para">ಮಾರುತಿ ಎಂಟರ್‌ಪ್ರೈಸಸ್ ಕೆಜಿಎಫ್ ಬಳಿಯ ಚಾಂಬರಸನಪಲ್ಲಿಯಲ್ಲಿದೆ. ರೇಷ್ಮೆ ಬೆಳೆಗಾರರಿಗೆ ಬೇಕಾದ ಎಲ್ಲಾ ಸಾಮಗ್ರಿಗಳು ಒಂದೇ ಕಡೆ — ಸಸಿಯಿಂದ ಚಂದ್ರಿಕೆವರೆಗೆ.</p>
+      <p>Maruthi Enterprises serves silk farmers in and around KGF with everything needed for sericulture — from mulberry saplings to chandrike — along with clean drinking water for homes and functions. The shop is run by proprietor Karthik Gowda and is open every day from 6 in the morning to 8 at night.</p>
+
+      <dl class="contact-box">
+        <dt>ವಿಳಾಸ · Address</dt>
+        <dd>Maruthi Enterprises, Chambarasanapalli, Kempapura, KGF — 563113, Karnataka</dd>
+        <dt>ಫೋನ್ / ವಾಟ್ಸಾಪ್ · Phone / WhatsApp</dt>
+        <dd><a href="tel:+919916139939">99161 39939</a> — ಕಾರ್ತಿಕ್ ಗೌಡ (Karthik Gowda)</dd>
+        <dt>ಇಮೇಲ್ · Email</dt>
+        <dd><a href="mailto:karthik27feb@gmail.com">karthik27feb@gmail.com</a></dd>
+        <dt>ಸಮಯ · Timings</dt>
+        <dd>ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 6 ರಿಂದ ರಾತ್ರಿ 8 · Every day, 6 AM to 8 PM</dd>
+      </dl>
+      <a class="map-link" href="https://www.google.com/maps/search/?api=1&amp;query=Chambarasanapalli%2C%20Kempapura%2C%20KGF%20563113" target="_blank" rel="noopener">ಗೂಗಲ್ ಮ್ಯಾಪ್‌ನಲ್ಲಿ ದಾರಿ ನೋಡಿ · Get directions on Google Maps</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    ಮಾರುತಿ ಎಂಟರ್‌ಪ್ರೈಸಸ್ · Maruthi Enterprises, KGF · ಮಾಲೀಕರು: ಕಾರ್ತಿಕ್ ಗೌಡ (Proprietor: Karthik Gowda)
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Contact actions">
+  <a class="btn-call" href="tel:+919916139939">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.2.2 2.4.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
+    ಕರೆ ಮಾಡಿ · Call
+  </a>
+  <a class="btn-wa" href="https://wa.me/919916139939?text=%E0%B2%A8%E0%B2%AE%E0%B2%B8%E0%B3%8D%E0%B2%95%E0%B2%BE%E0%B2%B0%2C%20Maruthi%20Enterprises.%20I%20want%20to%20order%20%2F%20ask%20price%3A%20" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.6-6.1c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.1.2-.3.2-.5.1-.3-.1-1.1-.4-2-1.2-.8-.7-1.3-1.5-1.4-1.8-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.8 2.8 4.4 3.9.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.4-.2z"/></svg>
+    ವಾಟ್ಸಾಪ್ · WhatsApp
+  </a>
+</nav>
+
+</body>
+</html>
